@@ -105,6 +105,14 @@ Verify an audit envelope without importing an FHE backend:
 fairlearn-fhe-verify envelope.json
 ```
 
+## Related VaultBytes projects
+
+- [regaudit-fhe](https://github.com/BAder82t/regaudit-fhe): signed, checkable evidence for AI audits.
+- [FHE Oracle](https://github.com/BAder82t/fhe-oracle-oss): searches for inputs where an encrypted program diverges from its plaintext reference.
+- [BHDR](https://github.com/BAder82t/bhdr-encrypted-shap): Kernel SHAP regression under CKKS, with its paper.
+
+All projects are listed in the [VaultBytes open-source index](https://github.com/BAder82t/vaultbytes-oss).
+
 ## License
 
 Apache-2.0. Compatible with Fairlearn (MIT).
